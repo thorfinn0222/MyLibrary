@@ -1,0 +1,13 @@
+AddUserForm$1.class
+BookTransactionForm$1.class
+usersCollection.class
+AddUserForm.class
+MainMenu$1.class
+MainMenu.class
+BookTransactionForm.class
+LibraryService.class
+com\mycompany\mylibrary\MyLibrary.class
+LibraryBookForm$1.class
+LibraryBookForm.class
+MongoDBConnection.class
+mongoClient.class
